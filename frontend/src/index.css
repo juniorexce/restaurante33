@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-amber-50: #FDF8F0;
+  --color-amber-100: #F5E6D3;
+  --color-amber-200: #E8D4B8;
+  --color-amber-300: #D4B896;
+  --color-amber-400: #D4A84B;
+  --color-amber-500: #C6923D;
+  --color-amber-600: #B07D2E;
+  --color-amber-700: #8B6524;
+  --color-amber-800: #6B4D1C;
+  --color-amber-900: #4A3513;
+  --color-amber-950: #2D200B;
+}
